@@ -1,0 +1,6 @@
+{
+  "name": "Unsur-unsur Bentuk Aljabar — MPI STEM Kelas VII",
+  "description": "Multimedia Pembelajaran Interaktif berbasis STEM untuk Matematika SMP Kelas VII tentang Variabel, Koefisien, Konstanta, dan Suku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
